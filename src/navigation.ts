@@ -86,11 +86,11 @@ export const headerData = {
       ],
     },
     {
-      text: 'Blog',
+      text: 'MEME',
       links: [
         {
-          text: 'Blog List',
-          href: getBlogPermalink(),
+          text: 'SRE Token',
+          href: getPermalink('/homes/saas'),
         },
         {
           text: 'Article',
