@@ -1,6 +1,6 @@
 site:
-  name: AstroWind
-  site: 'https://astrowind.vercel.app'
+  name: SreDex.Exchange
+  site: 'https://sredex.exchange'
   base: '/'
   trailingSlash: false
 
@@ -9,14 +9,14 @@ site:
 # Default SEO metadata
 metadata:
   title:
-    default: AstroWind
-    template: '%s — AstroWind'
-  description: "\U0001F680 Suitable for Startups, Small Business, Sass Websites, Professional Portfolios, Marketing Websites, Landing Pages & Blogs."
+    default: SreDex.Exchange
+    template: 'SreDex.Exchange'
+  description: "Sredex.Exchange — Fast, secure, and seamless cryptocurrency swaps. Trade your favorite digital assets with low fees, instant execution, and full control over your funds. 🌐⚡."
   robots:
     index: true
     follow: true
   openGraph:
-    site_name: AstroWind
+    site_name: SreDex.Exchange
     images:
       - url: '~/assets/images/default.png'
         width: 1200
